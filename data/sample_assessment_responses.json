@@ -1,0 +1,173 @@
+{
+  "assessment_id": "ASM-2024-001",
+  "vendor_id": "VND-001",
+  "assessment_type": "annual_review",
+  "assessor": "Lisa Johnson",
+  "reviewer": "Michael Torres",
+  "responses": [
+    {
+      "question_id": "GOV-001",
+      "domain": "governance",
+      "response": "Yes, CloudCore maintains a formal Information Security Policy reviewed and approved annually by the CISO and Board. Last review was January 2024.",
+      "evidence_provided": true,
+      "evidence_description": "Information Security Policy v4.2, Board approval meeting minutes dated 2024-01-15",
+      "score": 3
+    },
+    {
+      "question_id": "GOV-002",
+      "domain": "governance",
+      "response": "A dedicated CISO reports to the CEO with a team of 12 security professionals. Regular security committee meetings are held monthly.",
+      "evidence_provided": true,
+      "evidence_description": "Org chart, security team roster, meeting minutes",
+      "score": 3
+    },
+    {
+      "question_id": "GOV-003",
+      "domain": "governance",
+      "response": "Security awareness training is mandatory for all employees upon hiring and annually thereafter. Completion rate is tracked at 97%.",
+      "evidence_provided": true,
+      "evidence_description": "Training completion report, sample training materials",
+      "score": 3
+    },
+    {
+      "question_id": "AC-001",
+      "domain": "access_control",
+      "response": "RBAC is implemented through Azure AD with JIT access for privileged operations. Access reviews are conducted quarterly.",
+      "evidence_provided": true,
+      "evidence_description": "Azure AD configuration screenshots, access review reports",
+      "score": 3
+    },
+    {
+      "question_id": "AC-002",
+      "domain": "access_control",
+      "response": "MFA is enforced for all users via Azure AD Conditional Access policies. Hardware tokens are required for admin access.",
+      "evidence_provided": true,
+      "evidence_description": "Conditional Access policy export, MFA enrollment report",
+      "score": 3
+    },
+    {
+      "question_id": "DP-001",
+      "domain": "data_protection",
+      "response": "AES-256 encryption at rest for all customer data. TLS 1.3 enforced for data in transit. Key management uses AWS KMS.",
+      "evidence_provided": true,
+      "evidence_description": "Encryption configuration documentation, KMS key policy",
+      "score": 3
+    },
+    {
+      "question_id": "DP-002",
+      "domain": "data_protection",
+      "response": "Data classification policy exists but implementation is partially automated. Manual tagging is used for some data stores.",
+      "evidence_provided": true,
+      "evidence_description": "Data classification policy, DLP configuration",
+      "score": 2
+    },
+    {
+      "question_id": "IR-001",
+      "domain": "incident_response",
+      "response": "Formal IRP exists with defined severity levels and escalation paths. Tabletop exercises conducted bi-annually.",
+      "evidence_provided": true,
+      "evidence_description": "Incident Response Plan v3.1, tabletop exercise report",
+      "score": 3
+    },
+    {
+      "question_id": "IR-002",
+      "domain": "incident_response",
+      "response": "Customer notification within 72 hours of confirmed breach per contractual and regulatory requirements.",
+      "evidence_provided": true,
+      "evidence_description": "Breach notification procedures, communication templates",
+      "score": 3
+    },
+    {
+      "question_id": "BC-001",
+      "domain": "business_continuity",
+      "response": "BCP/DR plans are documented and tested annually. RTO is 4 hours, RPO is 1 hour for critical systems.",
+      "evidence_provided": true,
+      "evidence_description": "BCP document, DR test results from Q2 2024",
+      "score": 3
+    },
+    {
+      "question_id": "BC-002",
+      "domain": "business_continuity",
+      "response": "Multi-region deployment with automatic failover. Last failover test completed successfully in March 2024.",
+      "evidence_provided": true,
+      "evidence_description": "Architecture diagram, failover test report",
+      "score": 3
+    },
+    {
+      "question_id": "VM-001",
+      "domain": "vulnerability_management",
+      "response": "Weekly vulnerability scans using Qualys. Critical vulnerabilities patched within 24 hours, high within 7 days.",
+      "evidence_provided": true,
+      "evidence_description": "Vulnerability scan reports, patching SLA documentation",
+      "score": 3
+    },
+    {
+      "question_id": "VM-002",
+      "domain": "vulnerability_management",
+      "response": "Annual penetration testing by external firm. Most recent test identified 2 medium findings, both remediated.",
+      "evidence_provided": true,
+      "evidence_description": "Penetration test report (redacted), remediation evidence",
+      "score": 3
+    },
+    {
+      "question_id": "NS-001",
+      "domain": "network_security",
+      "response": "Network segmentation with micro-segmentation for production environment. WAF and IDS/IPS deployed.",
+      "evidence_provided": true,
+      "evidence_description": "Network architecture diagram, firewall rule set summary",
+      "score": 3
+    },
+    {
+      "question_id": "CM-001",
+      "domain": "change_management",
+      "response": "Formal change management process with CAB approval. Changes tracked in ServiceNow with approval workflow.",
+      "evidence_provided": true,
+      "evidence_description": "Change management policy, sample change tickets",
+      "score": 3
+    },
+    {
+      "question_id": "LM-001",
+      "domain": "logging_monitoring",
+      "response": "Centralized logging with Splunk SIEM. 90-day hot retention, 1-year cold storage. 24/7 SOC monitoring.",
+      "evidence_provided": true,
+      "evidence_description": "SIEM dashboard screenshots, log retention policy",
+      "score": 3
+    },
+    {
+      "question_id": "CS-001",
+      "domain": "cloud_security",
+      "response": "Cloud Security Posture Management (CSPM) tool deployed. CIS Benchmarks enforced via automation.",
+      "evidence_provided": true,
+      "evidence_description": "CSPM compliance report, CIS benchmark scan results",
+      "score": 3
+    },
+    {
+      "question_id": "TP-001",
+      "domain": "third_party_management",
+      "response": "Formal vendor management program with annual assessments for critical subcontractors. List of subprocessors maintained.",
+      "evidence_provided": false,
+      "evidence_description": "",
+      "score": 2
+    }
+  ],
+  "findings": [
+    {
+      "finding_id": "FND-001",
+      "title": "Incomplete Data Classification Automation",
+      "description": "Data classification policy exists but automated tagging is only partially implemented across all data stores.",
+      "domain": "data_protection",
+      "severity": "medium",
+      "remediation_plan": "Vendor to implement automated data classification tagging across all cloud storage by Q4 2024.",
+      "remediation_due_date": "2024-12-31"
+    },
+    {
+      "finding_id": "FND-002",
+      "title": "Subprocessor Assessment Evidence Gap",
+      "description": "Vendor manages third-party subprocessors but did not provide evidence of formal assessment documentation.",
+      "domain": "third_party_management",
+      "severity": "low",
+      "remediation_plan": "Vendor to provide subprocessor assessment evidence within 30 days.",
+      "remediation_due_date": "2024-09-30"
+    }
+  ]
+}

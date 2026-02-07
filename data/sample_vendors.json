@@ -1,0 +1,182 @@
+[
+  {
+    "vendor_id": "VND-001",
+    "name": "CloudCore Technologies",
+    "dba_name": "CloudCore",
+    "tier": "TIER_1_CRITICAL",
+    "status": "active",
+    "service_category": "cloud_infrastructure",
+    "data_classifications": ["confidential", "pii"],
+    "description": "Primary cloud infrastructure provider hosting production workloads and customer data.",
+    "country": "US",
+    "regulatory_requirements": ["SOC 2", "ISO 27001", "GDPR", "PCI-DSS"],
+    "business_owner": "Sarah Chen - VP Engineering",
+    "risk_owner": "Michael Torres - CISO",
+    "contacts": [
+      {
+        "name": "James Wilson",
+        "title": "Account Director",
+        "email": "j.wilson@cloudcore.example.com",
+        "phone": "+1-555-0101",
+        "is_primary": true
+      }
+    ],
+    "contract": {
+      "contract_id": "CTR-2024-001",
+      "start_date": "2024-01-01",
+      "end_date": "2026-12-31",
+      "annual_value": 450000.00,
+      "auto_renewal": true,
+      "termination_notice_days": 90,
+      "sla_defined": true,
+      "right_to_audit": true,
+      "data_protection_addendum": true,
+      "cyber_insurance_required": true,
+      "cyber_insurance_amount": 10000000.00
+    }
+  },
+  {
+    "vendor_id": "VND-002",
+    "name": "DataVault Analytics",
+    "dba_name": null,
+    "tier": "TIER_2_HIGH",
+    "status": "active",
+    "service_category": "data_processing",
+    "data_classifications": ["confidential", "pii", "phi"],
+    "description": "Data analytics platform processing customer behavioral and health-related metrics.",
+    "country": "US",
+    "regulatory_requirements": ["SOC 2", "HIPAA", "GDPR"],
+    "business_owner": "David Park - VP Data Science",
+    "risk_owner": "Lisa Johnson - Security Manager",
+    "contacts": [
+      {
+        "name": "Amanda Chen",
+        "title": "Security Compliance Lead",
+        "email": "a.chen@datavault.example.com",
+        "phone": "+1-555-0202",
+        "is_primary": true
+      }
+    ],
+    "contract": {
+      "contract_id": "CTR-2024-002",
+      "start_date": "2024-03-01",
+      "end_date": "2025-02-28",
+      "annual_value": 180000.00,
+      "auto_renewal": false,
+      "termination_notice_days": 60,
+      "sla_defined": true,
+      "right_to_audit": true,
+      "data_protection_addendum": true,
+      "cyber_insurance_required": true,
+      "cyber_insurance_amount": 5000000.00
+    }
+  },
+  {
+    "vendor_id": "VND-003",
+    "name": "SecureComms Global",
+    "dba_name": "SecureComms",
+    "tier": "TIER_3_MEDIUM",
+    "status": "active",
+    "service_category": "telecommunications",
+    "data_classifications": ["internal"],
+    "description": "Enterprise communications platform providing email and unified messaging services.",
+    "country": "GB",
+    "regulatory_requirements": ["ISO 27001", "GDPR"],
+    "business_owner": "Karen White - CTO",
+    "risk_owner": "Robert Kim - IT Security Lead",
+    "contacts": [
+      {
+        "name": "Emily Baker",
+        "title": "Enterprise Account Manager",
+        "email": "e.baker@securecomms.example.com",
+        "phone": "+44-20-5555-0303",
+        "is_primary": true
+      }
+    ],
+    "contract": {
+      "contract_id": "CTR-2024-003",
+      "start_date": "2024-06-01",
+      "end_date": "2025-05-31",
+      "annual_value": 75000.00,
+      "auto_renewal": true,
+      "termination_notice_days": 30,
+      "sla_defined": true,
+      "right_to_audit": false,
+      "data_protection_addendum": true,
+      "cyber_insurance_required": false,
+      "cyber_insurance_amount": 0
+    }
+  },
+  {
+    "vendor_id": "VND-004",
+    "name": "PrintWorks Express",
+    "dba_name": null,
+    "tier": "TIER_4_LOW",
+    "status": "active",
+    "service_category": "other",
+    "data_classifications": ["public"],
+    "description": "Office supply and document printing services for marketing materials.",
+    "country": "US",
+    "regulatory_requirements": [],
+    "business_owner": "Tom Richards - Office Manager",
+    "risk_owner": "Tom Richards - Office Manager",
+    "contacts": [
+      {
+        "name": "Nancy Hill",
+        "title": "Sales Representative",
+        "email": "n.hill@printworks.example.com",
+        "phone": "+1-555-0404",
+        "is_primary": true
+      }
+    ],
+    "contract": {
+      "contract_id": "CTR-2024-004",
+      "start_date": "2024-01-01",
+      "end_date": "2024-12-31",
+      "annual_value": 12000.00,
+      "auto_renewal": true,
+      "termination_notice_days": 15,
+      "sla_defined": false,
+      "right_to_audit": false,
+      "data_protection_addendum": false,
+      "cyber_insurance_required": false,
+      "cyber_insurance_amount": 0
+    }
+  },
+  {
+    "vendor_id": "VND-005",
+    "name": "CyberShield MSSP",
+    "dba_name": "CyberShield",
+    "tier": "TIER_1_CRITICAL",
+    "status": "active",
+    "service_category": "managed_services",
+    "data_classifications": ["restricted", "confidential"],
+    "description": "Managed Security Service Provider handling SOC operations, SIEM, and incident response.",
+    "country": "US",
+    "regulatory_requirements": ["SOC 2", "ISO 27001", "NIST CSF"],
+    "business_owner": "Michael Torres - CISO",
+    "risk_owner": "Michael Torres - CISO",
+    "contacts": [
+      {
+        "name": "Patricia Gomez",
+        "title": "Service Delivery Manager",
+        "email": "p.gomez@cybershield.example.com",
+        "phone": "+1-555-0505",
+        "is_primary": true
+      }
+    ],
+    "contract": {
+      "contract_id": "CTR-2024-005",
+      "start_date": "2024-02-01",
+      "end_date": "2027-01-31",
+      "annual_value": 620000.00,
+      "auto_renewal": false,
+      "termination_notice_days": 120,
+      "sla_defined": true,
+      "right_to_audit": true,
+      "data_protection_addendum": true,
+      "cyber_insurance_required": true,
+      "cyber_insurance_amount": 15000000.00
+    }
+  }
+]
